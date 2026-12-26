@@ -96,7 +96,7 @@ These benefits represent product hypotheses for future validation.
 
 Experience the interactive application:
 
-https://ironx10.github.io/
+https://ironx10.github.io/Demo_A_pay.html
 
 ## Run Locally
 
