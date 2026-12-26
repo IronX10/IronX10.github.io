@@ -2,7 +2,7 @@
 
 **An independent fintech product prototype combining digital payments with proactive personal finance management.**
 
-[Explore the Live Demo](https://ironx10.github.io/)
+[Explore the Live Demo](https://ironx10.github.io/Demo_A_pay.html)
 
 ## Overview
 
