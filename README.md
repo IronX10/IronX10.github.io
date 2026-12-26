@@ -123,13 +123,9 @@ To explore how digital payment platforms can evolve beyond transactional conveni
 
 ## Disclaimer
 
-A Pay is an independent educational and product innovation prototype. It is not affiliated with or endorsed by Amazon or Amazon Pay.
+A Pay is an independent educational and product innovation prototype.
 
 All transactions, balances, rewards and financial services are simulated. No real money is processed. Users should not enter real financial credentials or sensitive personal information.
-
-## Feedback
-
-Feedback from product managers, fintech professionals, developers and UX designers is welcome.
 
 ---
 
